@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/tmestudi/public_html/societa.tmestudio.wiz.com.ar/
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp -R index.html 404.html robots.txt .htaccess assets $DEPLOYPATH
