@@ -3,7 +3,8 @@
 Sitio de Societa, el servicio de constitución de sociedades (SAS, SRL y SA) de Tablado Marquez Estudio Contable.
 Sitio estático (HTML + CSS, sin compilación).
 
-- `/` – Home: planes, tasas oficiales, trámites posteriores, preguntas frecuentes y contacto por WhatsApp
+- `/` – Por ahora, página de «sitio en construcción» con WhatsApp y link al estudio.
+- `completo.html` – La home completa (planes, tasas, trámites, preguntas). No se publica: para lanzar, renombrarla a `index.html` (y completar los datos pendientes).
 - `404.html` – Página de error
 
 Mientras está en prueba, Google **no** lo indexa (ver «Al pasar a producción»).
