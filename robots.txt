@@ -1,4 +1,4 @@
-# Sitio en preparación (societa.tmestudio.wiz.com.ar): no indexar.
+# Sitio en preparación (societa.tmestudio.com.ar): no indexar.
 # Al pasar a producción, reemplazar por:
 #   User-agent: *
 #   Allow: /
